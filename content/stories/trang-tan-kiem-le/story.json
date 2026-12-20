@@ -1,0 +1,71 @@
+{
+  "slug": "trang-tan-kiem-le",
+  "title": "Trăng Tàn Kiếm Lệ",
+  "alt_title": "",
+  "author": "HuangLong",
+  "date": "2025-09-25",
+  "year": "2025",
+  "status": "Tạm ngưng",
+  "genres": [
+    "Chiến Thuật",
+    "Chiến Đấu",
+    "Fantasy",
+    "Kinh Dị",
+    "Ngôn Tình",
+    "Tiểu Thuyết",
+    "Tâm Lý"
+  ],
+  "synopsis": "Người ta gọi cô là Ánh Nguyệt, vì cô lặng lẽ và mờ nhạt như ánh trăng. Họ không biết rằng, đằng sau đôi mắt vô hồn đó là một vực thẳm ký ức bị niêm phong bởi máu. Mang theo thanh kiếm của kẻ vô hồn, cô đi tìm chiếc chuông bạc đã phá nát thế giới của mình. Nhưng thứ cô tìm thấy có thể không phải là kẻ thù, mà là một sự thật còn đáng sợ hơn.",
+  "adult": true,
+  "cover": "assets/covers/trang-tan-kiem-le.jpg",
+  "format": "Nhiều chương",
+  "series": "kiem-vu-duoi-trang",
+  "series_order": 2,
+  "featured": false,
+  "chapter_count": 6,
+  "word_count": 18045,
+  "chapters": [
+    {
+      "number": 1,
+      "title": "Chương 1: Mảnh Vỡ Trong Hoàng Hôn",
+      "file": "chapters/01.md",
+      "date": "2025-09-27",
+      "word_count": 2155
+    },
+    {
+      "number": 2,
+      "title": "Chương 2: Tiếng Vọng Từ Vực Thẳm",
+      "file": "chapters/02.md",
+      "date": "2025-09-27",
+      "word_count": 1788
+    },
+    {
+      "number": 3,
+      "title": "Chương 3: Tiếng Vọng Và Lưỡi Kiếm Câm Lặng",
+      "file": "chapters/03.md",
+      "date": "2025-09-27",
+      "word_count": 3318
+    },
+    {
+      "number": 4,
+      "title": "Chương 4: Giao Ước Dưới Trăng Khuyết",
+      "file": "chapters/04.md",
+      "date": "2025-09-27",
+      "word_count": 3041
+    },
+    {
+      "number": 5,
+      "title": "Chương 5: Giai Điệu Dưới Mái Hiên Rêu Phong",
+      "file": "chapters/05.md",
+      "date": "2025-09-27",
+      "word_count": 2512
+    },
+    {
+      "number": 6,
+      "title": "Chương 6: Vết Nứt Trên Mặt Hồ Băng",
+      "file": "chapters/06.md",
+      "date": "2025-09-27",
+      "word_count": 5231
+    }
+  ]
+}

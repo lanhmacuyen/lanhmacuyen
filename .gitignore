@@ -1,0 +1,11 @@
+# Generated static output (rebuilt automatically by GitHub Actions / build_site.py)
+dist/
+
+# Local-only dev notes
+PROGRESS.md
+
+# Python / OS temp files
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

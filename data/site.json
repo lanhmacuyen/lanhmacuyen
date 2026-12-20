@@ -1,0 +1,44 @@
+{
+  "title": "Lãnh Mặc Uyên",
+  "subtitle": "Thư viện sáng tác cá nhân — Truyện dài, Truyện ngắn & Thơ",
+  "author": "Lãnh Mặc Uyên",
+  "brand_mark": "IRCHRM",
+  "logo": "assets/img/logo.png",
+  "description": "Không gian lưu trữ và đọc trọn bộ sáng tác cá nhân của Lãnh Mặc Uyên (tiền thân Irresistible Charisma / irchrm.wordpress.com). Không quảng cáo, giữ nguyên bản thảo gốc.",
+  "legacy_url": "https://irchrm.wordpress.com",
+  "copyright": "© Lãnh Mặc Uyên. Toàn bộ tác phẩm thuộc bản quyền tác giả — vui lòng không reup khi chưa được phép.",
+  "series": [
+    {
+      "id": "bien-nien-phan-xet",
+      "title": "Biên Niên Phán Xét",
+      "alt_title": "The Nemesis Chronicles",
+      "status": "Hoàn thành · 5 phần",
+      "cover": "assets/covers/series-bien-nien-phan-xet.jpg",
+      "synopsis": "\"Sẽ thế nào nếu vụ tự sát hoàn hảo của một vị CEO vĩ đại thực chất là đòn trừng phạt đã được lập trình từ trước?\" Biên Niên Phán Xét lôi kéo người đọc vào một vũ trụ trinh thám tâm lý đen tối, nơi kẻ thủ ác — Trần Hoàng Long (KK) — không dùng dao hay súng để tước đoạt mạng sống. Hắn tước đoạt sự thật. Bằng thuật toán deepfake, sự thao túng tâm lý bệnh hoạn và kiến thức sâu rộng về biểu tượng học, hắn biến mỗi vụ án thành một \"tác phẩm phán xét\", buộc các nạn nhân phải tự tay xé nát di sản của chính mình trước khi chết. Đứng trước một bóng ma vô hình trong hệ thống số, Nữ thám tử Chung Băng Băng nhận ra: Muốn bắt một con quái vật, cô phải tự tay tháo xích cho những con quái vật khác. Một ván cờ tàn khốc bắt đầu, nơi ranh giới giữa công lý và sự sa ngã chỉ cách nhau một nhịp đập tim."
+    },
+    {
+      "id": "phuc-am-im-lang",
+      "title": "Phúc Âm Im Lặng",
+      "alt_title": "The Silent Gospel",
+      "status": "Hoàn thành · Tiền truyện & Phần 1",
+      "cover": "assets/covers/series-phuc-am-im-lang.jpg",
+      "synopsis": "Sử thi thần thoại đen tối về Neverland, nhân tộc sinh ra từ tro tàn Tế Đàn Tận Cùng và cuộc chiến diệt thần."
+    },
+    {
+      "id": "kiem-vu-duoi-trang",
+      "title": "Kiếm Vũ Dưới Trăng",
+      "alt_title": "Fantasy & Chiến Đấu",
+      "status": "Tạm ngưng",
+      "cover": "assets/covers/series-kiem-vu-duoi-trang.jpg",
+      "synopsis": "Hai câu chuyện kỳ ảo nơi lưỡi kiếm, phép thuật và bi kịch tâm lý giao thoa dưới ánh trăng tàn."
+    },
+    {
+      "id": "noi-gio-dung-lai",
+      "title": "Nơi Gió Dừng Lại",
+      "alt_title": "Tuyển tập Ngôn Tình",
+      "status": "Hoàn thành · 3 truyện",
+      "cover": "assets/covers/series-noi-gio-dung-lai.jpg",
+      "synopsis": "Ba câu chuyện mang sắc thái lãng mạn, trầm buồn và hoài niệm — mỗi truyện đều đã gộp trọn phần hậu/ngoại truyện."
+    }
+  ]
+}

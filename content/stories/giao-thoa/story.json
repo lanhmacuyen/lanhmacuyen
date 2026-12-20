@@ -1,0 +1,68 @@
+{
+  "slug": "giao-thoa",
+  "title": "Giao Thoa",
+  "alt_title": "",
+  "author": "HuangLong",
+  "date": "2025-09-19",
+  "year": "2025",
+  "status": "Hoàn thành",
+  "genres": [
+    "Boy Love",
+    "Học Đường",
+    "Ngôn Tình",
+    "Truyện Ngắn"
+  ],
+  "synopsis": "\"Với Tấn Phát, thế giới là một bản nhạc buồn với những nốt trầm triền miên. Với Văn Khanh, cuộc sống là một vũ khúc sôi động không bao giờ ngừng. Họ tìm thấy nhau qua một \"tần số vô hình\", một sự đồng điệu mà không ngôn từ nào có thể định nghĩa. Nhưng khi tần số ấy bị thế giới ồn ào ngoài kia nhiễu loạn, liệu họ sẽ chọn cách vặn nhỏ âm thanh của trái tim, hay dũng cảm cùng nhau biến nó thành bản giao hưởng của riêng mình? \"Tần Số Vô Hình\" – Khi tình yêu là cuộc đấu tranh để được sống thật với chính bản ngã.\"",
+  "adult": true,
+  "cover": "assets/covers/giao-thoa.jpg",
+  "format": "Nhiều chương",
+  "series": "",
+  "series_order": 0,
+  "featured": false,
+  "chapter_count": 6,
+  "word_count": 7314,
+  "chapters": [
+    {
+      "number": 1,
+      "title": "Chương 1",
+      "file": "chapters/01.md",
+      "date": "2025-09-19",
+      "word_count": 1503
+    },
+    {
+      "number": 2,
+      "title": "Chương 2",
+      "file": "chapters/02.md",
+      "date": "2025-09-19",
+      "word_count": 1435
+    },
+    {
+      "number": 3,
+      "title": "Chương 3",
+      "file": "chapters/03.md",
+      "date": "2025-09-25",
+      "word_count": 1205
+    },
+    {
+      "number": 4,
+      "title": "Chương 4",
+      "file": "chapters/04.md",
+      "date": "2025-09-25",
+      "word_count": 1107
+    },
+    {
+      "number": 5,
+      "title": "Chương 5",
+      "file": "chapters/05.md",
+      "date": "2025-09-25",
+      "word_count": 1195
+    },
+    {
+      "number": 6,
+      "title": "Chương 6",
+      "file": "chapters/06.md",
+      "date": "2025-09-25",
+      "word_count": 869
+    }
+  ]
+}

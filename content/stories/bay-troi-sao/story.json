@@ -1,0 +1,38 @@
+{
+  "slug": "bay-troi-sao",
+  "title": "Bẫy Trời Sao",
+  "alt_title": "Gồm Hậu truyện: Dạ Khúc Oải Hương",
+  "author": "HuangLong",
+  "date": "2025-04-13",
+  "year": "2025",
+  "status": "Hoàn thành",
+  "genres": [
+    "Ngôn Tình",
+    "Truyện Ngắn"
+  ],
+  "synopsis": "\" Em không sợ anh làm gì em à? \" (Đã gộp Hậu truyện: Dạ Khúc Oải Hương.)",
+  "adult": false,
+  "cover": "assets/covers/bay-troi-sao.jpg",
+  "format": "OneShot",
+  "series": "noi-gio-dung-lai",
+  "series_order": 1,
+  "featured": false,
+  "chapter_count": 2,
+  "word_count": 8313,
+  "chapters": [
+    {
+      "number": 1,
+      "title": "BẪY TRỜI SAO",
+      "file": "chapters/01.md",
+      "date": "2025-04-13",
+      "word_count": 2795
+    },
+    {
+      "number": 2,
+      "title": "Hậu truyện: Dạ Khúc Oải Hương",
+      "file": "chapters/02.md",
+      "date": "2026-03-10",
+      "word_count": 5518
+    }
+  ]
+}

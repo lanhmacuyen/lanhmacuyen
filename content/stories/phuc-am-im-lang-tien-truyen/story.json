@@ -1,0 +1,77 @@
+{
+  "slug": "phuc-am-im-lang-tien-truyen",
+  "title": "Phúc Âm Im Lặng 0: Sự Sa Ngã Của Vườn Địa Đàng",
+  "alt_title": "The Silent Gospel 0: The Fall of Eden",
+  "author": "Lãnh Mặc Uyên",
+  "date": "2026-08-03",
+  "year": "2026",
+  "status": "Hoàn thành",
+  "genres": [
+    "Fantasy",
+    "Kinh Dị",
+    "Diệt Thần",
+    "Thần Thoại",
+    "Sử Thi",
+    "Tiểu Thuyết"
+  ],
+  "synopsis": "\"Trước khi Kỷ Nguyên Của Những Vết Thương bắt đầu, Thiên Đường đã từng là một cơn ác mộng khoác áo phước lành.\" Phúc Âm Im Lặng: Sự Sa Ngã Của Vườn Địa Đàng đưa người đọc trở về Kỷ Nguyên Vàng — thời điểm Neverland không có màn đêm, không có bệnh tật, nhưng sự sống vĩnh cửu lại phát triển như một khối u ung thư nghẹt thở. Dưới tình yêu biến thái của Mẹ Stacia, cái chết bị cấm đoán, đẩy thế giới đến nguy cơ bị những \"Kẻ Tuyển Chọn\" từ vũ trụ xóa sổ. Cuộc chiến tàn khốc giữa các vị Thần nổ ra, dẫn đến sự ra đời của thanh Diệt Thần Kiếm Renovotion và cú đâm xé toạc không gian. Để cứu lấy thế giới khỏi sự hủy diệt, Leviathen đã tự biến thân xác mình thành Cây Thần để làm \"nút bần\" bịt kín lỗ hổng vũ trụ. Nhưng đó cũng là lúc một lời dối trá vĩ đại ra đời, châm ngòi cho hàng ngàn năm đau khổ của Nhân tộc...",
+  "adult": false,
+  "cover": "assets/covers/phuc-am-im-lang-tien-truyen.jpg",
+  "format": "Nhiều chương",
+  "series": "phuc-am-im-lang",
+  "series_order": 0,
+  "featured": false,
+  "chapter_count": 7,
+  "word_count": 10355,
+  "chapters": [
+    {
+      "number": 1,
+      "title": "Chương 1: Cái Lồng Kính Của Mẹ",
+      "file": "chapters/01.md",
+      "date": "2026-08-04",
+      "word_count": 1687
+    },
+    {
+      "number": 2,
+      "title": "Chương 2: Lệnh Triệu Tập Của Các Vì Sao",
+      "file": "chapters/02.md",
+      "date": "2026-08-04",
+      "word_count": 1502
+    },
+    {
+      "number": 3,
+      "title": "Chương 3: Cuộc Chiến Của Những Vết Nứt",
+      "file": "chapters/03.md",
+      "date": "2026-08-04",
+      "word_count": 1475
+    },
+    {
+      "number": 4,
+      "title": "Chương 4: Sự Hy Sinh Của Cái Chết",
+      "file": "chapters/04.md",
+      "date": "2026-08-04",
+      "word_count": 1365
+    },
+    {
+      "number": 5,
+      "title": "Chương 5: Nút Bần Của Vũ Trụ",
+      "file": "chapters/05.md",
+      "date": "2026-08-04",
+      "word_count": 1348
+    },
+    {
+      "number": 6,
+      "title": "Chương 6: Phúc Âm Của Kẻ Nói Dối",
+      "file": "chapters/06.md",
+      "date": "2026-08-04",
+      "word_count": 1289
+    },
+    {
+      "number": 7,
+      "title": "Chương 7: Lời Hứa Của Máu Và Sự Vỡ Vụn",
+      "file": "chapters/07.md",
+      "date": "2026-08-04",
+      "word_count": 1689
+    }
+  ]
+}

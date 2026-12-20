@@ -1,0 +1,131 @@
+{
+  "slug": "noi-canh-thien-su-khep-lai",
+  "title": "Nơi Cánh Thiên Sứ Khép Lại",
+  "alt_title": "",
+  "author": "Lãnh Mặc Uyên",
+  "date": "2026-05-20",
+  "year": "2026",
+  "status": "Hoàn thành",
+  "genres": [
+    "Học Đường",
+    "Tâm Lý",
+    "Ngôn Tình",
+    "Tiểu Thuyết"
+  ],
+  "synopsis": "Kẻ đứng trong bóng tối và thiên thần ướt sũng bước vào một cuộc đua điểm số, thương tích và những bí mật không thể nói thành lời.",
+  "adult": true,
+  "cover": "assets/covers/noi-canh-thien-su-khep-lai.jpg",
+  "format": "Nhiều chương",
+  "series": "",
+  "series_order": 0,
+  "featured": false,
+  "chapter_count": 15,
+  "word_count": 16164,
+  "chapters": [
+    {
+      "number": 1,
+      "title": "Chương 1: Kẻ Đứng Trong Bóng Tối Và Thiên Thần Ướt Sũng",
+      "file": "chapters/01.md",
+      "date": "2026-05-20",
+      "word_count": 1401
+    },
+    {
+      "number": 2,
+      "title": "Chương 2: Bữa Tối Của Những Kẻ “Hư Hỏng”",
+      "file": "chapters/02.md",
+      "date": "2026-05-20",
+      "word_count": 1368
+    },
+    {
+      "number": 3,
+      "title": "Chương 3: Vết Bầm Tím & Sự An Ủi Đầu Tiên",
+      "file": "chapters/03.md",
+      "date": "2026-05-20",
+      "word_count": 1580
+    },
+    {
+      "number": 4,
+      "title": "Chương 4: Sự Thay Đổi Của “Gã Trai Hư”",
+      "file": "chapters/04.md",
+      "date": "2026-05-20",
+      "word_count": 1121
+    },
+    {
+      "number": 5,
+      "title": "Chương 5: Lễ Hội Mùa Xuân & Phòng Thay Đồ",
+      "file": "chapters/05.md",
+      "date": "2026-05-20",
+      "word_count": 1420
+    },
+    {
+      "number": 6,
+      "title": "Chương 6: Kỳ Thi Chọn Đội Tuyển & Cái Giá Của Việc “Sai Số”",
+      "file": "chapters/06.md",
+      "date": "2026-05-20",
+      "word_count": 1123
+    },
+    {
+      "number": 7,
+      "title": "Chương 7: Chuyến Đi Thi & Khách Sạn Cách Âm Kém",
+      "file": "chapters/07.md",
+      "date": "2026-05-20",
+      "word_count": 1241
+    },
+    {
+      "number": 8,
+      "title": "Chương 8: Kế Hoạch Của Hacker & Bóng Ma Quá Khứ",
+      "file": "chapters/08.md",
+      "date": "2026-05-20",
+      "word_count": 849
+    },
+    {
+      "number": 9,
+      "title": "Chương 9: Mùa Hè Rực Lửa & Sự Cố Bể Bơi",
+      "file": "chapters/09.md",
+      "date": "2026-05-20",
+      "word_count": 942
+    },
+    {
+      "number": 10,
+      "title": "Chương 10: Ngày Phán Xét",
+      "file": "chapters/10.md",
+      "date": "2026-05-20",
+      "word_count": 1044
+    },
+    {
+      "number": 11,
+      "title": "Chương 11: Sống Chung & Sự “Sa Ngã” Hoàn Toàn",
+      "file": "chapters/11.md",
+      "date": "2026-05-20",
+      "word_count": 794
+    },
+    {
+      "number": 12,
+      "title": "Chương 12: Cuộc Đua Top 1 & Top 2",
+      "file": "chapters/12.md",
+      "date": "2026-05-20",
+      "word_count": 817
+    },
+    {
+      "number": 13,
+      "title": "Chương 13: Tết Của Riêng Hai Người",
+      "file": "chapters/13.md",
+      "date": "2026-05-20",
+      "word_count": 715
+    },
+    {
+      "number": 14,
+      "title": "Chương 14: Lễ Trưởng Thành & Bộ Đồng Phục Cuối Cùng",
+      "file": "chapters/14.md",
+      "date": "2026-05-20",
+      "word_count": 866
+    },
+    {
+      "number": 15,
+      "title": "Chương 15: Cánh Cửa Đại Học & Happy Ending",
+      "file": "chapters/15.md",
+      "date": "2026-05-20",
+      "word_count": 883
+    }
+  ]
+}

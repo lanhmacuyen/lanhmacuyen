@@ -1,0 +1,112 @@
+{
+  "slug": "bach-kiem-nguyet-hoa",
+  "title": "Bạch Kiếm Nguyệt Hoa",
+  "alt_title": "BẠCH KIẾM NGUYỆT HOA / SHELIA AWEN AESTH",
+  "author": "HuangLong",
+  "date": "2025-04-12",
+  "year": "2025",
+  "status": "Tạm ngưng",
+  "genres": [
+    "Chiến Thuật",
+    "Chiến Đấu",
+    "Fantasy",
+    "Học Đường",
+    "Ngôn Tình",
+    "Tiểu Thuyết"
+  ],
+  "synopsis": "The Crvstoria - Một thế giới có phép thuật và đầy rẫy quái vật. Tại nơi đó, Shelia, một cô gái với nhiều ước mơ và hy vọng, nhưng cô lại phải đối mặt với nhiều loại người, đôi lần còn bị ám sát, cô còn là người vấp ngã nhiều lần trong chuyện tình yêu, khó khăn trải đầy đường đời của cô. Đây là truyện kể về Shelia và hành trình tiêu diệt cái ác, giải phóng toàn cõi Crvstoria.",
+  "adult": true,
+  "cover": "assets/covers/bach-kiem-nguyet-hoa.jpg",
+  "format": "Nhiều chương",
+  "series": "kiem-vu-duoi-trang",
+  "series_order": 1,
+  "featured": false,
+  "chapter_count": 12,
+  "word_count": 18435,
+  "chapters": [
+    {
+      "number": 1,
+      "title": "Chương 1: Khởi Đầu",
+      "file": "chapters/01.md",
+      "date": "2025-04-12",
+      "word_count": 768
+    },
+    {
+      "number": 2,
+      "title": "Chương 2: The Crvstoria",
+      "file": "chapters/02.md",
+      "date": "2025-04-12",
+      "word_count": 953
+    },
+    {
+      "number": 3,
+      "title": "Chương 3.1: Thủ Đô Vương Quốc Asura – Đại Thành Azenara",
+      "file": "chapters/03.md",
+      "date": "2025-04-12",
+      "word_count": 1154
+    },
+    {
+      "number": 4,
+      "title": "Chương 3.2: Thủ Đô Vương Quốc Asura – Đại Thành Azenara",
+      "file": "chapters/04.md",
+      "date": "2025-04-12",
+      "word_count": 1166
+    },
+    {
+      "number": 5,
+      "title": "Chương 3.3: Thủ Đô Vương Quốc Asura – Đại Thành Azenara",
+      "file": "chapters/05.md",
+      "date": "2025-04-12",
+      "word_count": 1366
+    },
+    {
+      "number": 6,
+      "title": "Chương 4.1: Học Viện Roa",
+      "file": "chapters/06.md",
+      "date": "2025-04-12",
+      "word_count": 1994
+    },
+    {
+      "number": 7,
+      "title": "Chương 4.2: Học Viện Roa",
+      "file": "chapters/07.md",
+      "date": "2025-04-12",
+      "word_count": 2543
+    },
+    {
+      "number": 8,
+      "title": "Chương 4.3: Học Viện Roa",
+      "file": "chapters/08.md",
+      "date": "2025-04-12",
+      "word_count": 1842
+    },
+    {
+      "number": 9,
+      "title": "Chương 5.1: “Kiêu”",
+      "file": "chapters/09.md",
+      "date": "2025-04-12",
+      "word_count": 1251
+    },
+    {
+      "number": 10,
+      "title": "Chương 5.2: “Kiêu”",
+      "file": "chapters/10.md",
+      "date": "2025-04-12",
+      "word_count": 1727
+    },
+    {
+      "number": 11,
+      "title": "Chương 5.3: “Kiêu”",
+      "file": "chapters/11.md",
+      "date": "2025-04-12",
+      "word_count": 1198
+    },
+    {
+      "number": 12,
+      "title": "Chương 5.4: “Kiêu”",
+      "file": "chapters/12.md",
+      "date": "2025-04-12",
+      "word_count": 2473
+    }
+  ]
+}

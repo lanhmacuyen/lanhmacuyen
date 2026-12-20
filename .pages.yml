@@ -1,0 +1,45 @@
+# Pages CMS config (https://pagescms.org) — lets you publish from a browser/phone.
+# Connect this GitHub repo in Pages CMS, then add chapters/poems with a form.
+# NOTE: untested until the repo is on GitHub; adjust field names here if the CMS UI complains.
+
+media:
+  input: assets/covers
+  output: /assets/covers
+
+content:
+  - name: poems
+    label: Thơ
+    type: collection
+    path: content/poems
+    filename: "{fields.slug}.md"
+    format: yaml-frontmatter
+    fields:
+      - { name: title, label: Tên bài thơ, type: string, required: true }
+      - { name: slug, label: Đường dẫn (không dấu, nối bằng gạch), type: string, required: true }
+      - { name: author, label: Tác giả, type: string, default: Lãnh Mặc Uyên }
+      - { name: collection, label: Tập thơ, type: string, default: Thơ 2026 }
+      - { name: year, label: Năm, type: string, default: "2026" }
+      - { name: date_note, label: Ngày viết (VD 28.2.2026), type: string }
+      - { name: order, label: Thứ tự trong tập, type: number }
+      - { name: body, label: Nội dung, type: text }
+
+  - name: chapters
+    label: Chương truyện
+    type: collection
+    path: content/stories
+    subfolders: true
+    format: yaml-frontmatter
+    fields:
+      - { name: number, label: Số chương, type: number, required: true }
+      - { name: title, label: Tên chương (VD Chương 21: Tên chương), type: string, required: true }
+      - { name: date, label: Ngày đăng (YYYY-MM-DD), type: string }
+      - { name: body, label: Nội dung, type: text }
+
+  - name: about
+    label: Trang Giới thiệu
+    type: file
+    path: content/about.md
+    format: yaml-frontmatter
+    fields:
+      - { name: title, label: Tiêu đề, type: string }
+      - { name: body, label: Nội dung, type: text }

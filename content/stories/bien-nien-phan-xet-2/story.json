@@ -1,0 +1,90 @@
+{
+  "slug": "bien-nien-phan-xet-2",
+  "title": "Biên Niên Phán Xét II: Chân Dung Tử Thần",
+  "alt_title": "The Nemesis Chronicles II: Portrait of Death",
+  "author": "Lãnh Mặc Uyên",
+  "date": "2025-11-29",
+  "year": "2025",
+  "status": "Hoàn thành",
+  "genres": [
+    "Kinh Dị",
+    "Trinh Thám",
+    "Truyện Ngắn",
+    "Tâm Lý",
+    "Tội Phạm"
+  ],
+  "synopsis": "Ba năm sau khi \"Kẻ Kiến Tạo\" Trần Hoàng Long tan biến vào màn sương số, thành phố ngỡ rằng đã tìm lại được bình yên. Nữ thám tử Chung Băng Băng giờ đây đã là một huyền thoại, một \"Nữ Thần Thép\" bất khả chiến bại. Nhưng ác mộng không chết, nó chỉ thay đổi hình hài. Một chuỗi án mạng kinh hoàng bùng nổ: Một cô gái điếm bị chạm khắc như một bức tranh trừu tượng, một luật sư bị treo lên như cán cân công lý gãy nát... Kẻ thủ ác tự xưng là \"Họa Sĩ\" , kẻ dùng máu tươi làm màu vẽ và xác người làm toan để thực thi những bản án dựa trên thần thoại cổ xưa. Khi Băng Băng lột từng lớp mặt nạ của \"Họa Sĩ\", cô kinh hoàng nhận ra một sự thật: Kẻ cầm dao giết người chỉ là một cây cọ. Có một bàn tay khác, một bóng ma cũ từ quá khứ, đang cầm trịch bức họa đẫm máu này.",
+  "adult": true,
+  "cover": "assets/covers/bien-nien-phan-xet-2.jpg",
+  "format": "Nhiều chương",
+  "series": "bien-nien-phan-xet",
+  "series_order": 2,
+  "featured": false,
+  "chapter_count": 9,
+  "word_count": 11422,
+  "chapters": [
+    {
+      "number": 1,
+      "title": "Chương 1: Bức Chân Dung Đẫm Máu",
+      "file": "chapters/01.md",
+      "date": "2025-11-30",
+      "word_count": 1156
+    },
+    {
+      "number": 2,
+      "title": "Chương 2: Nét Vẽ Thứ Hai",
+      "file": "chapters/02.md",
+      "date": "2025-11-30",
+      "word_count": 1322
+    },
+    {
+      "number": 3,
+      "title": "Chương 3: Bảng Màu Của Tội Ác",
+      "file": "chapters/03.md",
+      "date": "2025-11-30",
+      "word_count": 1353
+    },
+    {
+      "number": 4,
+      "title": "Chương 4: Thách Thức Công Khai",
+      "file": "chapters/04.md",
+      "date": "2025-11-30",
+      "word_count": 1177
+    },
+    {
+      "number": 5,
+      "title": "Chương 5: Chân Dung Kẻ Sát Nhân",
+      "file": "chapters/05.md",
+      "date": "2025-11-30",
+      "word_count": 1414
+    },
+    {
+      "number": 6,
+      "title": "Chương 6: Điểm Mặt Họa Sĩ",
+      "file": "chapters/06.md",
+      "date": "2025-11-30",
+      "word_count": 1209
+    },
+    {
+      "number": 7,
+      "title": "Chương 7: Màn Kịch Cuối Cùng",
+      "file": "chapters/07.md",
+      "date": "2025-11-30",
+      "word_count": 1367
+    },
+    {
+      "number": 8,
+      "title": "Chương 8: Tro Tàn Nghi Vấn",
+      "file": "chapters/08.md",
+      "date": "2025-11-30",
+      "word_count": 1111
+    },
+    {
+      "number": 9,
+      "title": "Chương 9: Chữ Ký Của Bóng Ma",
+      "file": "chapters/09.md",
+      "date": "2025-11-30",
+      "word_count": 1313
+    }
+  ]
+}

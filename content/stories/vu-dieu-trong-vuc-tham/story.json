@@ -1,0 +1,40 @@
+{
+  "slug": "vu-dieu-trong-vuc-tham",
+  "title": "Vũ Điệu Trong Vực Thẳm",
+  "alt_title": "Điệu Valse Của Tro Tàn & Vực Thẳm Bình Yên",
+  "author": "HuangLong",
+  "date": "2025-04-20",
+  "year": "2025",
+  "status": "Hoàn thành",
+  "genres": [
+    "Kinh Dị",
+    "Ngôn Tình",
+    "Truyện Ngắn",
+    "Tâm Lý"
+  ],
+  "synopsis": "Hai bản OneShot pha trộn giữa tình yêu, bóng tối tâm lý và dư âm ám ảnh — gồm \"Điệu Valse Của Tro Tàn\" và \"Vực Thẳm Bình Yên\".",
+  "adult": true,
+  "cover": "assets/covers/vu-dieu-trong-vuc-tham.jpg",
+  "format": "Truyện Ngắn",
+  "series": "",
+  "series_order": null,
+  "featured": false,
+  "chapter_count": 2,
+  "word_count": 12999,
+  "chapters": [
+    {
+      "number": 1,
+      "title": "Điệu Valse Của Tro Tàn",
+      "file": "chapters/01.md",
+      "date": "2025-04-20",
+      "word_count": 6148
+    },
+    {
+      "number": 2,
+      "title": "Vực Thẳm Bình Yên",
+      "file": "chapters/02.md",
+      "date": "2025-04-25",
+      "word_count": 6851
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "slug": "duoi-tan-cay-hoang-hon",
+  "title": "Dưới Tán Cây Hoàng Hôn",
+  "alt_title": "Gồm Hậu truyện",
+  "author": "HuangLong",
+  "date": "2025-04-13",
+  "year": "2025",
+  "status": "Hoàn thành",
+  "genres": [
+    "Ngôn Tình",
+    "Truyện Ngắn"
+  ],
+  "synopsis": "\" Tám Ba Một \" (Đã gộp Hậu truyện: Dưới Tán Cây Hoàng Hôn.)",
+  "adult": false,
+  "cover": "assets/covers/duoi-tan-cay-hoang-hon.jpg",
+  "format": "OneShot",
+  "series": "noi-gio-dung-lai",
+  "series_order": 2,
+  "featured": false,
+  "chapter_count": 2,
+  "word_count": 10133,
+  "chapters": [
+    {
+      "number": 1,
+      "title": "DƯỚI TÁN CÂY HOÀNG HÔN",
+      "file": "chapters/01.md",
+      "date": "2025-04-13",
+      "word_count": 2867
+    },
+    {
+      "number": 2,
+      "title": "Hậu truyện: Dưới Tán Cây Hoàng Hôn",
+      "file": "chapters/02.md",
+      "date": "2026-03-12",
+      "word_count": 7266
+    }
+  ]
+}

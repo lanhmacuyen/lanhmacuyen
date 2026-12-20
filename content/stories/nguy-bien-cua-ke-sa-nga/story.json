@@ -1,0 +1,166 @@
+{
+  "slug": "nguy-bien-cua-ke-sa-nga",
+  "title": "Ngụy Biện Của Kẻ Sa Ngã",
+  "alt_title": "",
+  "author": "Lãnh Mặc Uyên",
+  "date": "2026-06-15",
+  "year": "2026",
+  "status": "Hoàn thành Phần 1",
+  "genres": [
+    "Học Đường",
+    "Tâm Lý",
+    "Ngôn Tình",
+    "Tiểu Thuyết"
+  ],
+  "synopsis": "Cuộc đấu trí đầy toan tính và ranh giới mong manh giữa lý trí và dục vọng — nơi hai kẻ ngụy biện bước vào ván cờ học đường trước khi cánh cửa thế giới người lớn mở ra.",
+  "adult": true,
+  "cover": "assets/covers/nguy-bien-cua-ke-sa-nga.jpg",
+  "format": "Nhiều chương",
+  "series": "",
+  "series_order": 0,
+  "featured": false,
+  "chapter_count": 20,
+  "word_count": 28599,
+  "chapters": [
+    {
+      "number": 1,
+      "title": "Chương 1: Tiền Đề Và Phản Đề",
+      "file": "chapters/01.md",
+      "date": "2026-06-15",
+      "word_count": 1431
+    },
+    {
+      "number": 2,
+      "title": "Chương 2: Ranh Giới Dưới Gầm Bàn",
+      "file": "chapters/02.md",
+      "date": "2026-06-15",
+      "word_count": 998
+    },
+    {
+      "number": 3,
+      "title": "Chương 3: Điểm Gãy Của Lý Trí",
+      "file": "chapters/03.md",
+      "date": "2026-06-15",
+      "word_count": 1948
+    },
+    {
+      "number": 4,
+      "title": "Chương 4: Giao Kèo Của Những Kẻ Ngụy Biện",
+      "file": "chapters/04.md",
+      "date": "2026-06-15",
+      "word_count": 1727
+    },
+    {
+      "number": 5,
+      "title": "Chương 5: Đối Thủ Đầu Tiên: Cỗ Máy Logic",
+      "file": "chapters/05.md",
+      "date": "2026-06-15",
+      "word_count": 1699
+    },
+    {
+      "number": 6,
+      "title": "Chương 6: Nghịch Lý Của Khoái Cảm",
+      "file": "chapters/06.md",
+      "date": "2026-06-15",
+      "word_count": 1664
+    },
+    {
+      "number": 7,
+      "title": "Chương 7: Lội Ngược Dòng",
+      "file": "chapters/07.md",
+      "date": "2026-06-15",
+      "word_count": 1686
+    },
+    {
+      "number": 8,
+      "title": "Chương 8: Thư Viện Đêm & “Phần Thưởng”",
+      "file": "chapters/08.md",
+      "date": "2026-06-15",
+      "word_count": 1476
+    },
+    {
+      "number": 9,
+      "title": "Chương 9: Lời Thách Đấu Từ Trường Quốc Tế",
+      "file": "chapters/09.md",
+      "date": "2026-06-15",
+      "word_count": 1252
+    },
+    {
+      "number": 10,
+      "title": "Chương 10: Training Địa Ngục",
+      "file": "chapters/10.md",
+      "date": "2026-06-15",
+      "word_count": 1569
+    },
+    {
+      "number": 11,
+      "title": "Chương 11: Trận Chiến Của Những Cái Đầu Lạnh",
+      "file": "chapters/11.md",
+      "date": "2026-06-15",
+      "word_count": 1301
+    },
+    {
+      "number": 12,
+      "title": "Chương 12: Cú Lật Bàn “Thiên Tài”",
+      "file": "chapters/12.md",
+      "date": "2026-06-15",
+      "word_count": 1274
+    },
+    {
+      "number": 13,
+      "title": "Chương 13: Ghen Tuông & Chiếm Hữu",
+      "file": "chapters/13.md",
+      "date": "2026-06-15",
+      "word_count": 1360
+    },
+    {
+      "number": 14,
+      "title": "Chương 14: Sự Cố Lộ Tẩy",
+      "file": "chapters/14.md",
+      "date": "2026-06-15",
+      "word_count": 1452
+    },
+    {
+      "number": 15,
+      "title": "Chương 15: Kẻ Giấu Mặt Lộ Diện",
+      "file": "chapters/15.md",
+      "date": "2026-06-15",
+      "word_count": 1530
+    },
+    {
+      "number": 16,
+      "title": "Chương 16: Song Kiếm Hợp Bích",
+      "file": "chapters/16.md",
+      "date": "2026-06-15",
+      "word_count": 995
+    },
+    {
+      "number": 17,
+      "title": "Chương 17: Trận Bán Kết: Sự Thật hay Hạnh Phúc?",
+      "file": "chapters/17.md",
+      "date": "2026-06-15",
+      "word_count": 1140
+    },
+    {
+      "number": 18,
+      "title": "Chương 18: Sự Sụp Đổ Của Alex",
+      "file": "chapters/18.md",
+      "date": "2026-06-15",
+      "word_count": 1335
+    },
+    {
+      "number": 19,
+      "title": "Chương 19: Luận Điểm Của Dục Vọng",
+      "file": "chapters/19.md",
+      "date": "2026-06-15",
+      "word_count": 1415
+    },
+    {
+      "number": 20,
+      "title": "Chương 20: Chân Trời Mới (Kết Thúc Phần 1)",
+      "file": "chapters/20.md",
+      "date": "2026-06-15",
+      "word_count": 1347
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "bien-nien-phan-xet-3",
+  "title": "Biên Niên Phán Xét III: Kẻ Môn Đồ Cuồng Loạn",
+  "alt_title": "The Nemesis Chronicles III: The Rabid Disciple",
+  "author": "Lãnh Mặc Uyên",
+  "date": "2026-01-17",
+  "year": "2026",
+  "status": "Hoàn thành",
+  "genres": [
+    "Chiến Đấu",
+    "Kinh Dị",
+    "Tiểu Thuyết",
+    "Trinh Thám",
+    "Tâm Lý",
+    "Tội Phạm"
+  ],
+  "synopsis": "\"...\"",
+  "adult": true,
+  "cover": "assets/covers/bien-nien-phan-xet-3.jpg",
+  "format": "Nhiều chương",
+  "series": "bien-nien-phan-xet",
+  "series_order": 3,
+  "featured": false,
+  "chapter_count": 8,
+  "word_count": 12982,
+  "chapters": [
+    {
+      "number": 1,
+      "title": "Chương 1: Kẻ Đến Từ Đỉnh Cao",
+      "file": "chapters/01.md",
+      "date": "2026-01-17",
+      "word_count": 1455
+    },
+    {
+      "number": 2,
+      "title": "Chương 2: Chiến Thắng Giả Tạo",
+      "file": "chapters/02.md",
+      "date": "2026-01-17",
+      "word_count": 1483
+    },
+    {
+      "number": 3,
+      "title": "Chương 3: Tiếng Hú Trong Rừng Thẳm",
+      "file": "chapters/03.md",
+      "date": "2026-01-17",
+      "word_count": 1684
+    },
+    {
+      "number": 4,
+      "title": "Chương 4: Bóng Ma Bên Bờ Biển",
+      "file": "chapters/04.md",
+      "date": "2026-01-17",
+      "word_count": 1882
+    },
+    {
+      "number": 5,
+      "title": "Chương 5: Lời Gợi Ý Của Ác Quỷ",
+      "file": "chapters/05.md",
+      "date": "2026-01-17",
+      "word_count": 1630
+    },
+    {
+      "number": 6,
+      "title": "Chương 6: Kẻ Bị Lãng Quên",
+      "file": "chapters/06.md",
+      "date": "2026-01-17",
+      "word_count": 1698
+    },
+    {
+      "number": 7,
+      "title": "Chương 7: Cuộc Săn Của Bầy Sói",
+      "file": "chapters/07.md",
+      "date": "2026-01-17",
+      "word_count": 1982
+    },
+    {
+      "number": 8,
+      "title": "Chương 8: Sự Thanh Trừng",
+      "file": "chapters/08.md",
+      "date": "2026-01-17",
+      "word_count": 1168
+    }
+  ]
+}

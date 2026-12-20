@@ -1,0 +1,83 @@
+{
+  "slug": "bien-nien-phan-xet",
+  "title": "Biên Niên Phán Xét I: Kiến Trúc Sư Tro Tàn",
+  "alt_title": "The Nemesis Chronicles I: Architect of Ashes",
+  "author": "Lãnh Mặc Uyên",
+  "date": "2025-11-29",
+  "year": "2025",
+  "status": "Hoàn thành",
+  "genres": [
+    "Kinh Dị",
+    "Trinh Thám",
+    "Truyện Ngắn",
+    "Tâm Lý",
+    "Tội Phạm"
+  ],
+  "synopsis": "“Sự thật không phải là thứ để người khác kể lại. Nó là thứ để được chiêm ngưỡng.”",
+  "adult": true,
+  "cover": "assets/covers/bien-nien-phan-xet.jpg",
+  "format": "Nhiều chương",
+  "series": "bien-nien-phan-xet",
+  "series_order": 1,
+  "featured": false,
+  "chapter_count": 8,
+  "word_count": 9628,
+  "chapters": [
+    {
+      "number": 1,
+      "title": "Chương 1: Di Chúc Của Ác Quỷ",
+      "file": "chapters/01.md",
+      "date": "2025-11-29",
+      "word_count": 1261
+    },
+    {
+      "number": 2,
+      "title": "Chương 2: Bức Chân Dung Bị Xé Nát",
+      "file": "chapters/02.md",
+      "date": "2025-11-29",
+      "word_count": 1315
+    },
+    {
+      "number": 3,
+      "title": "Chương 3: Bóng Ma Trong Hệ Thống",
+      "file": "chapters/03.md",
+      "date": "2025-11-29",
+      "word_count": 1298
+    },
+    {
+      "number": 4,
+      "title": "Chương 4: Đòn Tấn Công Cá Nhân",
+      "file": "chapters/04.md",
+      "date": "2025-11-29",
+      "word_count": 1155
+    },
+    {
+      "number": 5,
+      "title": "Chương 5: Mũi Kim Trong Ký Ức",
+      "file": "chapters/05.md",
+      "date": "2025-11-29",
+      "word_count": 1087
+    },
+    {
+      "number": 6,
+      "title": "Chương 6: Giải Phẫu Một Vụ Án",
+      "file": "chapters/06.md",
+      "date": "2025-11-29",
+      "word_count": 1249
+    },
+    {
+      "number": 7,
+      "title": "Chương 7: Sân Khấu Lật Ngược",
+      "file": "chapters/07.md",
+      "date": "2025-11-29",
+      "word_count": 962
+    },
+    {
+      "number": 8,
+      "title": "Chương 8: Màn Vĩ Thanh Của Bóng Ma",
+      "file": "chapters/08.md",
+      "date": "2025-11-29",
+      "word_count": 1301
+    }
+  ]
+}

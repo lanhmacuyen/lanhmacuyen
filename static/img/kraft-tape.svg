@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 48" fill="none">
+  <defs>
+    <linearGradient id="tapeGrad" x1="0" y1="0" x2="180" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9A724F" stop-opacity="0.76"/>
+      <stop offset="48%" stop-color="#AE8660" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#8B6342" stop-opacity="0.78"/>
+    </linearGradient>
+    <filter id="tapeGrain" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="2" result="n"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.35  0 0 0 0 0.22  0 0 0 0 0.12  0 0 0 0.08 0" in="n" result="gn"/>
+      <feComposite in="gn" in2="SourceGraphic" operator="in"/>
+    </filter>
+  </defs>
+  <path d="M6 4 L174 3 L170 10 L176 16 L171 23 L177 30 L171 37 L175 44 L5 45 L9 38 L3 31 L9 24 L4 17 L10 10 Z"
+        fill="url(#tapeGrad)"/>
+  <path d="M6 4 L174 3 L170 10 L176 16 L171 23 L177 30 L171 37 L175 44 L5 45 L9 38 L3 31 L9 24 L4 17 L10 10 Z"
+        fill="#FFFFFF" fill-opacity="0.06" filter="url(#tapeGrain)"/>
+  <line x1="12" y1="7" x2="168" y2="6" stroke="#F6E7D2" stroke-opacity="0.22" stroke-width="1"/>
+  <line x1="10" y1="43" x2="170" y2="42" stroke="#4B2E19" stroke-opacity="0.18" stroke-width="1"/>
+</svg>

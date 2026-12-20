@@ -1,0 +1,71 @@
+{
+  "slug": "bien-nien-phan-xet-5",
+  "title": "Biên Niên Phán Xét V: Hoàng Hôn Của Các Vị Thần",
+  "alt_title": "The Nemesis Chronicles V: Twilight of the Gods",
+  "author": "Lãnh Mặc Uyên",
+  "date": "2026-01-18",
+  "year": "2026",
+  "status": "Hoàn thành",
+  "genres": [
+    "Chiến Thuật",
+    "Chiến Đấu",
+    "Kinh Dị",
+    "Tiểu Thuyết",
+    "Trinh Thám",
+    "Tâm Lý",
+    "Tội Phạm"
+  ],
+  "synopsis": "Cái Kết hay Khởi Đầu?",
+  "adult": true,
+  "cover": "assets/covers/bien-nien-phan-xet-5.jpg",
+  "format": "Nhiều chương",
+  "series": "bien-nien-phan-xet",
+  "series_order": 5,
+  "featured": false,
+  "chapter_count": 6,
+  "word_count": 7029,
+  "chapters": [
+    {
+      "number": 1,
+      "title": "Chương 1: Sự Phản Bội Của Những Con Số",
+      "file": "chapters/01.md",
+      "date": "2026-01-18",
+      "word_count": 931
+    },
+    {
+      "number": 2,
+      "title": "Chương 2: Pháo Đài Số",
+      "file": "chapters/02.md",
+      "date": "2026-01-18",
+      "word_count": 1149
+    },
+    {
+      "number": 3,
+      "title": "Chương 3: Bóng Ma Đi Dạo",
+      "file": "chapters/03.md",
+      "date": "2026-01-18",
+      "word_count": 1137
+    },
+    {
+      "number": 4,
+      "title": "Chương 4: Cuộc Đối Thoại Của Những Kẻ Điên",
+      "file": "chapters/04.md",
+      "date": "2026-01-18",
+      "word_count": 1295
+    },
+    {
+      "number": 5,
+      "title": "Chương 5: Sự Xuất Hiện Của Đấng Kiến Tạo",
+      "file": "chapters/05.md",
+      "date": "2026-01-18",
+      "word_count": 1308
+    },
+    {
+      "number": 6,
+      "title": "Chương 6: Vĩ Thanh Dưới Mưa",
+      "file": "chapters/06.md",
+      "date": "2026-01-18",
+      "word_count": 1209
+    }
+  ]
+}

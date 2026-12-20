@@ -1,0 +1,66 @@
+{
+  "slug": "noi-gio-thu-dung-lai",
+  "title": "Nơi Gió Thu Dừng Lại",
+  "alt_title": "Gồm Ngoại truyện: Suỵt, Bố Mẹ Đang Ngủ",
+  "author": "HuangLong",
+  "date": "2025-04-20",
+  "year": "2025",
+  "status": "Hoàn thành",
+  "genres": [
+    "Ngôn Tình",
+    "Truyện Ngắn"
+  ],
+  "synopsis": "\" Em đến đây có việc gì? \" (Đã gộp Ngoại truyện: Suỵt, Bố Mẹ Đang Ngủ.)",
+  "adult": true,
+  "cover": "assets/covers/noi-gio-thu-dung-lai.jpg",
+  "format": "Nhiều chương",
+  "series": "noi-gio-dung-lai",
+  "series_order": 3,
+  "featured": false,
+  "chapter_count": 6,
+  "word_count": 34578,
+  "chapters": [
+    {
+      "number": 1,
+      "title": "Chương 1",
+      "file": "chapters/01.md",
+      "date": "2025-04-20",
+      "word_count": 6394
+    },
+    {
+      "number": 2,
+      "title": "Chương 2",
+      "file": "chapters/02.md",
+      "date": "2025-04-25",
+      "word_count": 6784
+    },
+    {
+      "number": 3,
+      "title": "Chương 3",
+      "file": "chapters/03.md",
+      "date": "2025-04-25",
+      "word_count": 4918
+    },
+    {
+      "number": 4,
+      "title": "Chương 4",
+      "file": "chapters/04.md",
+      "date": "2025-06-09",
+      "word_count": 3483
+    },
+    {
+      "number": 5,
+      "title": "Chương 5",
+      "file": "chapters/05.md",
+      "date": "2025-06-09",
+      "word_count": 3146
+    },
+    {
+      "number": 6,
+      "title": "Ngoại truyện: Suỵt, Bố Mẹ Đang Ngủ",
+      "file": "chapters/06.md",
+      "date": "2026-03-18",
+      "word_count": 9853
+    }
+  ]
+}

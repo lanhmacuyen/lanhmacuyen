@@ -1,0 +1,101 @@
+{
+  "slug": "phuc-am-im-lang-p1",
+  "title": "Phúc Âm Im Lặng I: Kỷ Nguyên Của Những Vết Thương",
+  "alt_title": "The Silent Gospel I: Age of Wounds",
+  "author": "Lãnh Mặc Uyên",
+  "date": "2026-08-03",
+  "year": "2026",
+  "status": "Hoàn thành",
+  "genres": [
+    "Bi Kịch",
+    "Chiến Thuật",
+    "Chiến Đấu",
+    "Diệt Thần",
+    "Fantasy",
+    "Kinh Dị",
+    "Sử Thi",
+    "Thần Thoại",
+    "Tiểu Thuyết"
+  ],
+  "synopsis": "\"Cái chết không phải là hình phạt. Nó là món quà cuối cùng.\" Được tạo ra từ bụi tro của Tế Đàn Tận Cùng, Nhân tộc sinh ra với một linh hồn rỗng tuếch — một bể chứa vô hạn cho nỗi đau. Để giải thoát cho thế giới khỏi giấc mơ điên loạn của Đại Giáo Chủ Haza, Ren buộc phải bước vào con đường báng bổ nhất: Trở thành Kẻ Diệt Thần. Mỗi bước chân hắn đi qua là một vết sẹo trên mặt đất. Mỗi nhát chém hắn hạ xuống là một lời tuyên án dành cho những kẻ tự xưng là Thần. Một cuốn sử thi Dark Fantasy tăm tối, nơi ranh giới giữa Sự Sống và Sự Diệt Vong được viết bằng máu, sắt gỉ và tro tàn.",
+  "adult": false,
+  "cover": "assets/covers/phuc-am-im-lang-p1.jpg",
+  "format": "Nhiều chương",
+  "series": "phuc-am-im-lang",
+  "series_order": 1,
+  "featured": true,
+  "chapter_count": 10,
+  "word_count": 15272,
+  "chapters": [
+    {
+      "number": 1,
+      "title": "Chương 1: Kẻ Được Chọn Bởi Cái Chết",
+      "file": "chapters/01.md",
+      "date": "2026-08-03",
+      "word_count": 1409
+    },
+    {
+      "number": 2,
+      "title": "Chương 2: Bể Chứa Của Sự Rỗng Tuếch",
+      "file": "chapters/02.md",
+      "date": "2026-08-03",
+      "word_count": 1697
+    },
+    {
+      "number": 3,
+      "title": "Chương 3: Bóng Ma Của Long Thần",
+      "file": "chapters/03.md",
+      "date": "2026-08-03",
+      "word_count": 1545
+    },
+    {
+      "number": 4,
+      "title": "Chương 4: Lò Rèn Của Sự Tuyệt Vọng",
+      "file": "chapters/04.md",
+      "date": "2026-08-03",
+      "word_count": 1632
+    },
+    {
+      "number": 5,
+      "title": "Chương 5: Thư Viện Của Những Trang Da",
+      "file": "chapters/05.md",
+      "date": "2026-08-03",
+      "word_count": 1557
+    },
+    {
+      "number": 6,
+      "title": "Chương 6: Cánh Đồng Của Những Bức Tượng Khóc",
+      "file": "chapters/06.md",
+      "date": "2026-08-03",
+      "word_count": 1346
+    },
+    {
+      "number": 7,
+      "title": "Chương 7: Tế Đàn Tận Cùng - Nơi Bắt Đầu Và Kết Thúc",
+      "file": "chapters/07.md",
+      "date": "2026-08-03",
+      "word_count": 1539
+    },
+    {
+      "number": 8,
+      "title": "Chương 8: Cuộc Xâm Lăng Thánh Đường",
+      "file": "chapters/08.md",
+      "date": "2026-08-03",
+      "word_count": 1472
+    },
+    {
+      "number": 9,
+      "title": "Chương 9: Ngai Vàng Máu - Haza Thức Tỉnh",
+      "file": "chapters/09.md",
+      "date": "2026-08-03",
+      "word_count": 1610
+    },
+    {
+      "number": 10,
+      "title": "Chương 10: Nhát Chém Của Sự Tự Do",
+      "file": "chapters/10.md",
+      "date": "2026-08-03",
+      "word_count": 1465
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "bien-nien-phan-xet-4",
+  "title": "Biên Niên Phán Xét IV: Tiếng Vọng Của Ác Quỷ",
+  "alt_title": "The Nemesis Chronicles IV: The Devil's Echo",
+  "author": "Lãnh Mặc Uyên",
+  "date": "2026-01-17",
+  "year": "2026",
+  "status": "Hoàn thành",
+  "genres": [
+    "Chiến Thuật",
+    "Kinh Dị",
+    "Tiểu Thuyết",
+    "Trinh Thám",
+    "Tâm Lý",
+    "Tội Phạm"
+  ],
+  "synopsis": "Đọc rồi biết =))",
+  "adult": true,
+  "cover": "assets/covers/bien-nien-phan-xet-4.jpg",
+  "format": "Nhiều chương",
+  "series": "bien-nien-phan-xet",
+  "series_order": 4,
+  "featured": false,
+  "chapter_count": 6,
+  "word_count": 8364,
+  "chapters": [
+    {
+      "number": 1,
+      "title": "Chương 1: Ngai Vàng Khiếm Khuyết",
+      "file": "chapters/01.md",
+      "date": "2026-01-18",
+      "word_count": 1576
+    },
+    {
+      "number": 2,
+      "title": "Chương 2: Dạ Tiệc Của Những Con Sói",
+      "file": "chapters/02.md",
+      "date": "2026-01-18",
+      "word_count": 1568
+    },
+    {
+      "number": 3,
+      "title": "Chương 3: Lời Thì Thầm Trên Ban Công",
+      "file": "chapters/03.md",
+      "date": "2026-01-18",
+      "word_count": 1699
+    },
+    {
+      "number": 4,
+      "title": "Chương 4: Những Đứa Con Của Rồng",
+      "file": "chapters/04.md",
+      "date": "2026-01-18",
+      "word_count": 1441
+    },
+    {
+      "number": 5,
+      "title": "Chương 5: Nước Cờ Thí Hậu",
+      "file": "chapters/05.md",
+      "date": "2026-01-18",
+      "word_count": 908
+    },
+    {
+      "number": 6,
+      "title": "Chương 6: Đêm Của Những Bóng Ma",
+      "file": "chapters/06.md",
+      "date": "2026-01-18",
+      "word_count": 1172
+    }
+  ]
+}

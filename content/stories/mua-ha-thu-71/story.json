@@ -1,0 +1,33 @@
+{
+  "slug": "mua-ha-thu-71",
+  "title": "Mùa Hạ Thứ 71",
+  "alt_title": "",
+  "author": "Pucton , HuangLong",
+  "date": "2025-03-16",
+  "year": "2025",
+  "status": "Hoàn thành",
+  "genres": [
+    "Boy Love",
+    "Học Đường",
+    "Ngôn Tình",
+    "Truyện Ngắn"
+  ],
+  "synopsis": "\"Anh đến hơi trễ...\"",
+  "adult": false,
+  "cover": "assets/covers/mua-ha-thu-71.jpg",
+  "format": "OneShot",
+  "series": "",
+  "series_order": 0,
+  "featured": false,
+  "chapter_count": 1,
+  "word_count": 3250,
+  "chapters": [
+    {
+      "number": 1,
+      "title": "MÙA HẠ THỨ 71",
+      "file": "chapters/01.md",
+      "date": "2025-03-16",
+      "word_count": 3250
+    }
+  ]
+}

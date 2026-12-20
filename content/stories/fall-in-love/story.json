@@ -1,0 +1,33 @@
+{
+  "slug": "fall-in-love",
+  "title": "Fall In Love",
+  "alt_title": "",
+  "author": "HuangLong",
+  "date": "2025-04-13",
+  "year": "2025",
+  "status": "Hoàn thành",
+  "genres": [
+    "Học Đường",
+    "Ngôn Tình",
+    "Nhật Ký",
+    "Truyện Ngắn"
+  ],
+  "synopsis": "\" Lúc tao nhìn mấy con kiến, tao nhận ra tao đã yêu mày mất rồi... \"",
+  "adult": false,
+  "cover": "assets/covers/fall-in-love.jpg",
+  "format": "OneShot",
+  "series": "",
+  "series_order": 0,
+  "featured": false,
+  "chapter_count": 1,
+  "word_count": 5206,
+  "chapters": [
+    {
+      "number": 1,
+      "title": "FALL IN LOVE",
+      "file": "chapters/01.md",
+      "date": "2025-04-13",
+      "word_count": 5206
+    }
+  ]
+}
